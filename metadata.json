@@ -1,0 +1,5 @@
+{
+  "name": "Food Delivery Admin Dashboard",
+  "description": "A comprehensive admin dashboard for a food delivery platform featuring real-time analytics, restaurant management, order tracking, and AI-powered insights using Gemini.",
+  "requestFramePermissions": []
+}
